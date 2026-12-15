@@ -33,5 +33,6 @@
       "Description": "Epoch-preserving BrainVision representation; no additional signal processing"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.0",
+  "DatasetDOI": "10.82901/nemar.nm001654"
 }
