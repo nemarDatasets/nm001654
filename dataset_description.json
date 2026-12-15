@@ -1,0 +1,37 @@
+{
+  "Name": "EEG dataset for evaluation of a single-session SIT effect in healthy aging",
+  "BIDSVersion": "1.10.1",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nikita Frolov",
+    "Elena Pitsik",
+    "Vadim V. Grubov",
+    "Artem Badarin",
+    "Vladimir Maksimenko",
+    "Alexander E. Hramov"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.14695578.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.14695578.v1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3390/s23146420"
+  ],
+  "EthicsApprovals": [
+    "An experimental study was approved by the local ethics committee of the Immanuel Kant Baltic Federal University and performed in accordance with the Declaration of Helsinki."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Upstream filtering, ICA and epoch selection",
+      "Description": "Processing described in the pinned source record"
+    },
+    {
+      "Name": "NEMAR format conversion",
+      "Description": "Epoch-preserving BrainVision representation; no additional signal processing"
+    }
+  ],
+  "Version": "1.0.0"
+}

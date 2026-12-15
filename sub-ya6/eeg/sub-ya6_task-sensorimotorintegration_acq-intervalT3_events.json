@@ -1,0 +1,15 @@
+{
+  "trial_type": {
+    "Description": "Epoch boundaries and time-zero auditory stimulus onsets.",
+    "Levels": {
+      "epoch": "Start of one retained upstream epoch",
+      "stimulus": "Auditory stimulus at original epoch time zero; short/long identity is not recoverable from the generic source code"
+    }
+  },
+  "value": {
+    "Description": "Unmodified upstream FIFF event code; stimulus-condition meaning not documented in the files"
+  },
+  "sample": {
+    "Description": "Zero-based sample offset in the stored BrainVision file"
+  }
+}

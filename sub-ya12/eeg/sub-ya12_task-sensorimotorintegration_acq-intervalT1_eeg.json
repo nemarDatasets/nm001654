@@ -1,0 +1,25 @@
+{
+  "TaskName": "sensorimotorintegration",
+  "TaskDescription": "Clench left or right hand in response to short or long auditory stimuli; acquisition labels intervalT1 through intervalT4 identify source-defined chronological training intervals.",
+  "SamplingFrequency": 250.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "Earlobe reference electrodes A1 and A2; source does not specify the reference combination.",
+  "EEGGround": "Above the forehead",
+  "EEGPlacementScheme": "extended 10-20",
+  "EEGChannelCount": 31,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "RecordingType": "epoched",
+  "EpochLength": 6.004,
+  "RecordingDuration": 60.04,
+  "SoftwareFilters": {
+    "Upstream": {
+      "Description": "50 Hz notch; fifth-order Butterworth 1-100 Hz; ICA ocular and cardiac artifact removal; manual epoch rejection"
+    }
+  },
+  "Manufacturer": "Medicom MTD",
+  "ManufacturersModelName": "Encephalan-EEGR-19/26"
+}
