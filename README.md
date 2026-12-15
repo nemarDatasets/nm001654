@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001654-blue)](https://doi.org/10.82901/nemar.nm001654)
+
 Derivative EEG from 24 young and elderly adults performing auditory-cued sensorimotor integration; all 96 deposited epoch files are converted to BrainVision.
 
 # EEG dataset for evaluation of a single-session SIT effect in healthy aging
