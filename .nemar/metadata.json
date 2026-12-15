@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG dataset for evaluation of a single-session SIT effect in healthy aging",
+  "description": "Derivative EEG dataset from 24 healthy young and elderly adults (11 elderly, 13 young) performing an auditory-cued sensorimotor integration task, in which auditory-duration discrimination was followed by hand clenching. It covers four successive training intervals per participant and comprises 31-channel epoched recordings (960 retained epochs) that were filtered, cleaned of ocular and cardiac artifacts with ICA, and converted to BrainVision format. The data support evaluation of single-session sensorimotor integration training effects in healthy aging.",
+  "methods_description": "EEG was recorded at 250 Hz from 31 channels. Upstream processing applied a 50 Hz notch filter, fifth-order 1-100 Hz Butterworth filtering, ICA removal of ocular and cardiac artifacts, epoching from -3 to +3 s around stimulus onset, and manual artifact rejection. 10 epochs were retained per interval file. The FIFF files were converted to BrainVision format without further filtering, re-referencing, or interpolation.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Nikita Frolov": {
       "orcid": "0000-0002-2788-1907",
@@ -27,6 +32,28 @@
     },
     "Alexander E. Hramov": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Aging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000375"
+    },
+    {
+      "term": "sensorimotor integration"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "sensorimotor training"
+    },
+    {
+      "term": "epoched data"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.14695578.v1",
@@ -49,14 +76,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG dataset for evaluation of a single-session SIT effect in healthy aging",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "170 MB (97 files)"
   ],
@@ -67,29 +91,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Derivative EEG dataset from 24 healthy young and elderly adults (13 young, 11 elderly) performing a repetitive auditory-cued sensorimotor integration task, used to evaluate the effect of a single session of sensorimotor integration training (SIT) in healthy aging. It contains 960 preprocessed epochs (10 per file across four successive training intervals) with 31 EEG channels at 250 Hz, converted to BrainVision format. Continuous unsegmented EEG and EMG are not included.",
-  "methods_description": "31-channel EEG recorded at 250 Hz while participants performed auditory-duration discrimination followed by hand clenching across four successive training intervals. Upstream processing included a 50 Hz notch filter, fifth-order 1-100 Hz Butterworth filtering, ICA removal of ocular and cardiac artifacts, epoching (-3 to +3 s around stimulus), and manual artifact rejection.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "aging"
-    },
-    {
-      "term": "sensorimotor integration"
-    },
-    {
-      "term": "auditory discrimination"
-    },
-    {
-      "term": "attention"
-    },
-    {
-      "term": "epoched data"
-    }
-  ],
-  "source_hash": "1072735e88534e98d55da17f6f38a62938b0921e0cbf7f6c726a34a5d425aaca"
+  "source_hash": "8c6901e46c400690e2d37b34bcaada30bd8b7154f782eeaa0a1373c57b30008d"
 }
